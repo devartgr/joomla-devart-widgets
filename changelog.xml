@@ -4,6 +4,23 @@
     <changelog>
         <element>pkg_devartwidgets</element>
         <type>package</type>
+        <version>2.0.3</version>
+        <fix>
+            <item>Widget payload cache base aligned with JPATH_CACHE / Global Config cache_path (News/Slider pattern) so System → Clear Cache and joomla.php cache:clean wipe Widgets immediately</item>
+            <item>Scrub leftover JPATH_ROOT/cache/com_devartwidgets on purge and update (pre-alignment tree no longer survives Clear Cache)</item>
+            <item>Content plugin bumps WidgetCache generation on article/category save, state, delete, and featured changes</item>
+        </fix>
+        <note>
+            <item>After Joomla Clear Cache + Cloudflare purge, frontend widget changes apply without waiting for TTL</item>
+            <item>Article SEF without a category/article menu Itemid remains expected Joomla behaviour — use a (hidden) category menu for clean SEF routes</item>
+            <item>No database schema changes</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartwidgets</element>
+        <type>package</type>
         <version>2.0.2</version>
         <fix>
             <item>Remove orphan DevArt Sources Updates site on install/update (companion-only; private update.xml URL 404)</item>

@@ -6,12 +6,12 @@
         <element>pkg_devartwidgets</element>
         <type>package</type>
         <client>site</client>
-        <version>2.0.2</version>
+        <version>2.0.3</version>
         <infourl title="DevArt Widgets">https://github.com/devartgr/joomla-devart-widgets</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-widgets/releases/download/v2.0.2/pkg_devartwidgets_v2.0.2.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-widgets/releases/download/v2.0.3/pkg_devartwidgets_v2.0.3.zip</downloadurl>
         </downloads>
-        <sha256>e897ac1032cafe75a851c186f40f2b9e47adc5af8d90f6475ee0e06b7ffd3c72</sha256>
+        <sha256>f436578824ac3f6d2662001ea79b44a5927fa4b28e2c89b07aea36ef5c3b7d22</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

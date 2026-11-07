@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.3 - 2026-11-07
+
+Fix Widgets payload cache so **System → Clear Cache** / `cache:clean` (and CF purge of HTML) take effect immediately. Cache base aligned with `JPATH_CACHE` / Global Config `cache_path` (same pattern as News/Slider); leftover `JPATH_ROOT/cache/com_devartwidgets` scrubbed on purge/update; content plugin bumps generation on article/category save, state, delete, and featured. Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.
+
+Note: clean article SEF still needs a category/article menu Itemid (expected Joomla routing); use a hidden category menu when needed.
+
 ## 2.0.2 - 2026-11-06
 
 Remove orphan **DevArt Sources Updates** site (private `update.xml` URL caused Joomla “Could not open update site”). Pin Sources companion **1.0.2** (no public updateservers; companion-only). Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.
