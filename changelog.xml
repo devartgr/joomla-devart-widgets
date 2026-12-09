@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
 
+
+    <changelog>
+        <element>pkg_devartwidgets</element>
+        <type>package</type>
+        <version>2.0.4</version>
+        <fix>
+            <item>Hover Feature Cards: desktop overlay hover gated to fine-pointer + min-width 981px (avoids sticky :hover flicker with video)</item>
+            <item>Hover Feature Cards: mobile/narrow keeps the same overlay effect via tap-to-toggle (.is-dw-hfc-active) instead of sticky :hover</item>
+            <item>Hover Feature Cards: never CSS-scale video media; harden video cards against transform/transition layer thrash while autoplay plays</item>
+        </fix>
+        <note>
+            <item>Overlay visual effect remains available on mobile; interaction is tap instead of sticky hover</item>
+            <item>Manifest creationDate set to 2026-12-09</item>
+            <item>No database schema changes</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+        </note>
+    </changelog>
+
     <changelog>
         <element>pkg_devartwidgets</element>
         <type>package</type>
